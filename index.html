@@ -312,7 +312,7 @@ body::before{
 <div class="modal-content">
 <h3 id="siegeProgress" style="color: #ff8c00; text-transform: uppercase;"></h3>
 <div aria-live="polite" id="questionPlayerScore">SCORE: 0 PTS</div>
-<div class="question-only" id="questionTimer">TIEMPO: 20s</div>
+<div class="question-only" id="questionTimer">TIEMPO: 30s</div>
 <p class="question-only" id="triviaQuestion" style="font-size:28px; line-height: 1.5; margin: 30px 0; font-weight: bold;"></p>
 <div class="question-only" id="answerBox"></div>
 <button class="question-only" id="rerollBtn" onclick="useReroll()">CHANGE QUESTION · 20 PTS</button><button class="question-only" id="revealAnswerBtn" onclick="document.getElementById('answerBox').style.display='block'" style="background:transparent; border:1px solid #555; color:#888; padding:8px 15px; cursor:pointer; border-radius:5px;">REVEAL ANSWER</button>
@@ -1445,7 +1445,7 @@ body::before{
         let playerAnswerStreak = [0,0,0,0,0,0];
         let playerBestAnswerStreak = [0,0,0,0,0,0];
         let currentQuestionType = 'normal';
-        let questionTimerInterval = null, questionSecondsRemaining = 20, questionResolved = false;
+        let questionTimerInterval = null, questionSecondsRemaining = 30, questionResolved = false;
         const COLORS = ['#ff1744','#00e5ff','#ffd600','#76ff03','#d500f9','#ff6d00'];
         const COORDS = { "na": [45, -100], "sa": [-20, -60], "eu": [52, 15], "af": [5, 20], "as": [50, 100], "oc": [-25, 135] };
         const CONTINENTS = ["na", "sa", "eu", "af", "as", "oc"];
